@@ -1,0 +1,11 @@
+/* Block editor styles so content looks like the front end. */
+body {
+	font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+	font-size: 16px;
+	line-height: 1.7;
+	color: #3b464f;
+}
+h1, h2, h3, h4, h5, h6 { font-weight: 700; line-height: 1.2; color: #1f262b; }
+h2 { color: #0066ad; }
+a { color: #0066ad; }
+.wp-block-button__link { background: #3db54a; border-radius: 999px; font-weight: 600; }
